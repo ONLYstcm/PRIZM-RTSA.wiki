@@ -1,8 +1,8 @@
-# Libraries and Packages
+##  Libraries and Packages
 - matplotlib
 - pyside
 - numpy
 - scio (included in the repository)
 
-# Software
+## Software
 - gnome-terminal
