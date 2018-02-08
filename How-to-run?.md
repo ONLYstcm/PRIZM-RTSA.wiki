@@ -1,6 +1,6 @@
 ## Run the main script
 Once the snapboard has started capturing the spectra. Run the following commands in the cloned folder in the following sequence
-- chmod +x *.sh _(only run this command once after cloning the repository)_
+- chmod +x *.sh _(this command only needs to be executed once after cloning the repository)_
 - ./run.sh
 
 Then enter the IP address of the RaspberryPi connected to the snapboard. (Ensure that a SSH_RSA KEY pair has been established on the RaspberryPi to prevent password request for every _ssh_)
