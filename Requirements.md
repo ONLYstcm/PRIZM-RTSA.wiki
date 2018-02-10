@@ -7,4 +7,4 @@
 ## Software
 - gnome-terminal
 - python 2.7
-- Qt4
+- PyQt4
