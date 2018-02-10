@@ -6,3 +6,4 @@
 
 ## Software
 - gnome-terminal
+- python 2.7
